@@ -2,7 +2,7 @@ import { streamText } from "ai";
 import { google } from "@ai-sdk/google";
 import { NextRequest } from "next/server";
 
-const model = google("gemini-2.0-flash-001", {
+const model = google("gemini-2.5-flash-lite", {
   safetySettings: [
     {
       category: "HARM_CATEGORY_HARASSMENT",
